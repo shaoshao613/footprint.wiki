@@ -27,6 +27,6 @@
 > 地址：[http://120.25.151.196/footprint/user/create.php]
 ``` javascript
 {
-    "userID": 123234345,
+    "userId": 123234345,
     "token": "dsfdgdfgergxzcergv",
 }
