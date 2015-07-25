@@ -32,11 +32,21 @@
 > 地址：[http://120.25.151.196/footprint/footprint/discover.php]
 ``` javascript
 {
-    "ok": 1,
-    "data":{
-           id:10086
-    }
-
+	ok: 1,
+	data: [
+		{
+			id: 12321,
+			title: "sdf",
+			url: "sdf",
+			like: 1232
+		},
+		{
+			id: 12321,
+			title: "sdf",
+			url: "sdf",
+			like: 1232
+		}
+	]
 }
 ``` javascript
 {
