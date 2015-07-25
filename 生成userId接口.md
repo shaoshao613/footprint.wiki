@@ -1,12 +1,8 @@
-目录
-
-1. 查询指定项目属性接口
-
 ***
 
-**1. 查询指定项目属性**
+**User/create.php**
 ###### 接口功能
-> 获取制定项目的分类信息
+> 获取新生成的userId和token
 
 ###### URL
 > [http://120.25.151.196/footprint/user/create.php]
