@@ -24,10 +24,9 @@
 |token  |string | 验证的密钥                      |
 
 ###### 接口示例
-> 地址：[http://www.api.com/index.php?name="可口可乐"&type=1](http://www.api.com/index.php?name="可口可乐"&type=1)
+> 地址：[http://120.25.151.196/footprint/user/create.php]
 ``` javascript
 {
-    "statue": 0,
-    "company": "可口可乐",
-    "category": "饮料",
+    "userID": 123234345,
+    "token": "dsfdgdfgergxzcergv",
 }
