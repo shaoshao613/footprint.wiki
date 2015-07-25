@@ -35,17 +35,25 @@
 	ok: 1,
 	data: [
 		{
-			id: 12321,
-			title: "sdf",
-			url: "sdf",
-			like: 1232
-		},
-		{
-			id: 12321,
-			title: "sdf",
-			url: "sdf",
-			like: 1232
-		}
+	            "id": 21324234, 
+	            "foot": {
+	                "id": 12321, 
+	                "title": "sdf", 
+	                "url": "sdf"
+	            }, 
+	            "initiative": true, 
+	            "timestamp": "1437814360"
+	        }, 
+	        {
+	            "id": 21324234, 
+	            "foot": {
+	                "id": 12321, 
+	                "title": "sdf", 
+	                "url": "sdf"
+	            }, 
+	            "initiative": true, 
+	            "timestamp": "1437814360"
+	        }
 	]
 }
 ``` javascript
