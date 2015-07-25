@@ -19,7 +19,6 @@
 |footId     |ture    |int    |查看某一榜单上的item的Id     |
 |token   |ture    |string    |验证的密钥    |
 |initiative  |ture    |boolean    |是否为主动    |
-|time    |ture    |int       |在页面停留的时间(毫秒)  |
 |tag     |false   |String    |想打的tag，有多个tag已逗号分割 |
 
 ###### 返回字段
