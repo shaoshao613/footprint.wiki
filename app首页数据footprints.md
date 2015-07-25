@@ -41,6 +41,8 @@
 	                "title": "sdf", 
 	                "url": "sdf"
 	            }, 
+                    "user":{
+                     }
 	            "initiative": true, 
 	            "timestamp": "1437814360"
 	        }, 
@@ -51,6 +53,8 @@
 	                "title": "sdf", 
 	                "url": "sdf"
 	            }, 
+                    "user":{
+                     }, 
 	            "initiative": true, 
 	            "timestamp": "1437814360"
 	        }
