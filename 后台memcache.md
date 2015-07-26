@@ -1,4 +1,4 @@
-***token 对应 userId
+***token 对应 userId***
 ***"u"+userId 对应 token
 ***url 对应 footId
 ***"like"+footId 对应有多少人喜欢
